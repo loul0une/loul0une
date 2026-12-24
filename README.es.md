@@ -1,0 +1,92 @@
+<p align="right"><a href="https://github.com/loul0une/loul0une/blob/main/README.md"><img src="https://img.shields.io/badge/EN-30363d?style=flat-square" alt="EN"/></a> <a href="https://github.com/loul0une/loul0une/blob/main/README.fr.md"><img src="https://img.shields.io/badge/FR-30363d?style=flat-square" alt="FR"/></a> <a href="https://github.com/loul0une/loul0une/blob/main/README.es.md"><img src="https://img.shields.io/badge/ES-238636?style=flat-square" alt="ES"/></a></p>
+
+<h1 align="center">Hola, soy Elouan Gachet 👋</h1>
+<p align="center">Estudiante de 1.er año de ingeniería en ESEO Angers · desarrollador en prácticas</p>
+
+## Sobre mí
+
+- Desarrollador en formación dual en **Kelio** (software de RR. HH., grupo Bodet), junto con la carrera de ingeniería en **ESEO**
+- Antes en **Exail Photonics**: aplicaciones web Symfony para la producción industrial
+- BUT en Informática, IUT de Lannion
+- Alojo mis propios servicios: multimedia, servidor de juego, monitorización
+
+## Tecnologías
+
+**Lenguajes**<br>
+<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+
+**Frameworks**<br>
+<img src="https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white" alt="Symfony"/>
+<img src="https://img.shields.io/badge/Vue-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+
+**Datos**<br>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+
+**Infra y herramientas**<br>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white" alt="Tailscale"/>
+
+## Homelab
+
+Un PC Dell con Debian 13, convertido en servidor personal. Con Docker y Dokploy instalé:
+
+- **Una plataforma de streaming**: mis amigos y yo pedimos una película o serie en Seerr. La búsqueda, la descarga detrás de una VPN y la organización están automatizadas, y luego la vemos en Jellyfin. Seerr me avisa por Telegram al recibir la solicitud y al terminar la descarga.
+- **Un servidor de juego**: Project Zomboid, controlado por un bot de Telegram compartido con los jugadores para iniciarlo, detenerlo, actualizarlo y ver su estado. Se detiene solo cuando nadie juega, para liberar RAM.
+- **Las herramientas para gestionarlo todo**: panel Homarr, supervisión con Beszel, seguimiento de nuevas versiones con WUD y gestor de contraseñas Vaultwarden.
+
+El acceso remoto pasa por la red privada Tailscale.
+
+<p align="center"><img src="https://raw.githubusercontent.com/loul0une/loul0une/main/assets/homelab-es.svg" alt="Esquema de mi homelab: Seerr, Sonarr/Radarr, Prowlarr, qBittorrent + VPN, Jellyfin, Telegram, Homarr, Beszel, WUD, Vaultwarden, Project Zomboid, Tailscale" width="100%"/></p>
+
+## Proyectos
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| **homeserver** | Configuración de mi homelab | Docker Compose |
+| [**Marelle**](https://github.com/Loloseiz/ProjetTrinomeE3a) | Proyecto escolar en equipo: juego del molino | Python |
+| **Fluxy** | Agregador RSS con TF-IDF | MongoDB, Express, Vue, Node |
+| **D&D tools** | Herramientas de campaña y combate para D&D | Python |
+
+<!-- Portfolio : à réactiver quand il sera en ligne
+📂 **[Portfolio](https://loul0une.github.io/Portfolio/)**
+-->
+
+### Próximamente
+
+- [ ] Almacenamiento SSD y RAID 1
+- [ ] Immich para las fotos, Nextcloud y Paperless-ngx para los archivos
+- [ ] Pi-hole en una Raspberry Pi
+- [ ] Mi portafolio
+
+## Contribuciones
+
+<p align="center"><img src="https://raw.githubusercontent.com/loul0une/loul0une/main/assets/calendar.svg" alt="Contribuciones" width="100%"/></p>
+
+<details>
+<summary><b>▶ Lanzar el snake  ·  vuelve a pulsar para regresar al calendario</b></summary>
+<br>
+<p align="center"><img src="https://raw.githubusercontent.com/loul0une/loul0une/main/assets/snake.svg" alt="Snake" width="100%"/></p>
+</details>
+
+## Contacto
+
+<p>
+<a href="https://www.linkedin.com/in/elouan-gachet-8a39402aa/"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40"/></a>
+<a href="https://codepen.io/loul0une"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="CodePen" height="30" width="40"/></a>
+<a href="https://discord.gg/loul0une"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Discord" height="30" width="40"/></a>
+</p>
+
+## Apoyo
+
+<a href="https://ko-fi.com/loul0une"><img src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="Ko-fi"/></a>
