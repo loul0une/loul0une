@@ -1,0 +1,92 @@
+<p align="right"><a href="https://github.com/loul0une/loul0une/blob/main/README.md"><img src="https://img.shields.io/badge/EN-238636?style=flat-square" alt="EN"/></a> <a href="https://github.com/loul0une/loul0une/blob/main/README.fr.md"><img src="https://img.shields.io/badge/FR-30363d?style=flat-square" alt="FR"/></a> <a href="https://github.com/loul0une/loul0une/blob/main/README.es.md"><img src="https://img.shields.io/badge/ES-30363d?style=flat-square" alt="ES"/></a></p>
+
+<h1 align="center">Hi, I'm Elouan Gachet 👋</h1>
+<p align="center">1st-year engineering student at ESEO Angers · apprentice developer</p>
+
+## About
+
+- Apprentice developer at **Kelio** (HR software, Bodet Group), alongside the engineering degree at **ESEO**
+- Previously an apprentice at **Exail Photonics**: Symfony web applications for industrial production
+- BUT in Computer Science, IUT de Lannion
+- I self-host my own services: media, game server, monitoring
+
+## Tech stack
+
+**Languages**<br>
+<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+
+**Frameworks**<br>
+<img src="https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white" alt="Symfony"/>
+<img src="https://img.shields.io/badge/Vue-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+
+**Data**<br>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+
+**Infra & tools**<br>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white" alt="Tailscale"/>
+
+## Homelab
+
+A Dell PC running Debian 13, turned into a personal server. With Docker and Dokploy, I set up:
+
+- **A streaming platform**: my friends and I request a movie or show in Seerr. Searching, downloading behind a VPN and sorting are automated, then we watch in Jellyfin. Seerr notifies me on Telegram when a request comes in, then when its download is finished.
+- **A game server**: Project Zomboid, run from a Telegram bot shared with the players to start, stop and update it and check its status. It stops by itself when nobody is playing, to free up RAM.
+- **The tools to run it all**: Homarr dashboard, Beszel monitoring, WUD to track new versions and Vaultwarden as password manager.
+
+Remote access goes through the private Tailscale network.
+
+<p align="center"><img src="https://raw.githubusercontent.com/loul0une/loul0une/main/assets/homelab-en.svg" alt="Diagram of my homelab: Seerr, Sonarr/Radarr, Prowlarr, qBittorrent + VPN, Jellyfin, Telegram, Homarr, Beszel, WUD, Vaultwarden, Project Zomboid, Tailscale" width="100%"/></p>
+
+## Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| **homeserver** | Configuration of my homelab | Docker Compose |
+| [**Marelle**](https://github.com/Loloseiz/ProjetTrinomeE3a) | School team project: Marelle (Nine Men's Morris) game | Python |
+| **Fluxy** | RSS aggregator using TF-IDF | MongoDB, Express, Vue, Node |
+| **D&D tools** | Campaign and combat tools for D&D | Python |
+
+<!-- Portfolio : à réactiver quand il sera en ligne
+📂 **[Portfolio](https://loul0une.github.io/Portfolio/)**
+-->
+
+### Coming next
+
+- [ ] SSD and RAID 1 storage
+- [ ] Immich for photos, Nextcloud and Paperless-ngx for files
+- [ ] Pi-hole on a Raspberry Pi
+- [ ] My portfolio
+
+## Contributions
+
+<p align="center"><img src="https://raw.githubusercontent.com/loul0une/loul0une/main/assets/calendar.svg" alt="Contributions" width="100%"/></p>
+
+<details>
+<summary><b>▶ Start the snake  ·  click again to go back to the calendar</b></summary>
+<br>
+<p align="center"><img src="https://raw.githubusercontent.com/loul0une/loul0une/main/assets/snake.svg" alt="Snake" width="100%"/></p>
+</details>
+
+## Connect with me
+
+<p>
+<a href="https://www.linkedin.com/in/elouan-gachet-8a39402aa/"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40"/></a>
+<a href="https://codepen.io/loul0une"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="CodePen" height="30" width="40"/></a>
+<a href="https://discord.gg/loul0une"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Discord" height="30" width="40"/></a>
+</p>
+
+## Support
+
+<a href="https://ko-fi.com/loul0une"><img src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="Ko-fi"/></a>
