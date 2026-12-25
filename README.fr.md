@@ -58,16 +58,13 @@ L'accès à distance passe par le réseau privé Tailscale.
 | **Fluxy** | Agrégateur RSS avec TF-IDF | MongoDB, Express, Vue, Node |
 | **D&D tools** | Outils de campagne et de combat pour D&D | Python |
 
-<!-- Portfolio : à réactiver quand il sera en ligne
 📂 **[Portfolio](https://loul0une.github.io/Portfolio/)**
--->
 
 ### À venir
 
 - [ ] Stockage SSD et RAID 1
 - [ ] Immich pour les photos, Nextcloud et Paperless-ngx pour les fichiers
 - [ ] Pi-hole sur Raspberry Pi
-- [ ] Mon portfolio
 
 ## Contributions
 
