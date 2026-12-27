@@ -3,6 +3,8 @@
 <h1 align="center">Hola, soy Elouan Gachet 👋</h1>
 <p align="center">Estudiante de 1.er año de ingeniería en ESEO Angers · desarrollador en prácticas</p>
 
+<p align="center"><a href="https://loul0une.github.io/Portfolio/"><img src="https://img.shields.io/badge/Ver_mi_portafolio-1f6feb?style=for-the-badge&logo=githubpages&logoColor=white" alt="Ver mi portafolio"/></a></p>
+
 ## Sobre mí
 
 - Desarrollador en formación dual en **Kelio** (software de RR. HH., grupo Bodet), junto con la carrera de ingeniería en **ESEO**
@@ -57,8 +59,6 @@ El acceso remoto pasa por la red privada Tailscale.
 | [**Marelle**](https://github.com/Loloseiz/ProjetTrinomeE3a) | Proyecto escolar en equipo: juego del molino | Python |
 | **Fluxy** | Agregador RSS con TF-IDF | MongoDB, Express, Vue, Node |
 | **D&D tools** | Herramientas de campaña y combate para D&D | Python |
-
-📂 **[Portfolio](https://loul0une.github.io/Portfolio/)**
 
 ### Próximamente
 

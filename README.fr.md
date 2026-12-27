@@ -3,6 +3,8 @@
 <h1 align="center">Salut, moi c'est Elouan Gachet 👋</h1>
 <p align="center">Élève ingénieur en 1ère année à l'ESEO Angers · développeur en alternance</p>
 
+<p align="center"><a href="https://loul0une.github.io/Portfolio/"><img src="https://img.shields.io/badge/Voir_mon_portfolio-1f6feb?style=for-the-badge&logo=githubpages&logoColor=white" alt="Voir mon portfolio"/></a></p>
+
 ## À propos
 
 - Développeur en alternance chez **Kelio** (logiciel RH, groupe Bodet), en parallèle du diplôme d'ingénieur à l'**ESEO**
@@ -57,8 +59,6 @@ L'accès à distance passe par le réseau privé Tailscale.
 | [**Marelle**](https://github.com/Loloseiz/ProjetTrinomeE3a) | Projet d'école en équipe : jeu de la Marelle | Python |
 | **Fluxy** | Agrégateur RSS avec TF-IDF | MongoDB, Express, Vue, Node |
 | **D&D tools** | Outils de campagne et de combat pour D&D | Python |
-
-📂 **[Portfolio](https://loul0une.github.io/Portfolio/)**
 
 ### À venir
 

@@ -3,6 +3,8 @@
 <h1 align="center">Hi, I'm Elouan Gachet 👋</h1>
 <p align="center">1st-year engineering student at ESEO Angers · apprentice developer</p>
 
+<p align="center"><a href="https://loul0une.github.io/Portfolio/"><img src="https://img.shields.io/badge/See_my_portfolio-1f6feb?style=for-the-badge&logo=githubpages&logoColor=white" alt="See my portfolio"/></a></p>
+
 ## About
 
 - Apprentice developer at **Kelio** (HR software, Bodet Group), alongside the engineering degree at **ESEO**
@@ -57,8 +59,6 @@ Remote access goes through the private Tailscale network.
 | [**Marelle**](https://github.com/Loloseiz/ProjetTrinomeE3a) | School team project: Marelle (Nine Men's Morris) game | Python |
 | **Fluxy** | RSS aggregator using TF-IDF | MongoDB, Express, Vue, Node |
 | **D&D tools** | Campaign and combat tools for D&D | Python |
-
-📂 **[Portfolio](https://loul0une.github.io/Portfolio/)**
 
 ### Coming next
 
