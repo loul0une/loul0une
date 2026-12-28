@@ -68,10 +68,10 @@ Remote access goes through the private Tailscale network.
 
 ## Contributions
 
-<p align="center"><img src="https://raw.githubusercontent.com/loul0une/loul0une/main/assets/calendar.svg" alt="Contributions" width="100%"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/loul0une/loul0une/main/isocalendar.svg" alt="Contributions" width="100%"/></p>
 
 <details>
-<summary><b>▶ Start the snake  ·  click again to go back to the calendar</b></summary>
+<summary><b>▶ Start the snake  ·  click again to go close it</b></summary>
 <br>
 <p align="center"><img src="https://raw.githubusercontent.com/loul0une/loul0une/main/assets/snake.svg" alt="Snake" width="100%"/></p>
 </details>

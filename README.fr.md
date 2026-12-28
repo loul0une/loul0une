@@ -68,10 +68,10 @@ L'accès à distance passe par le réseau privé Tailscale.
 
 ## Contributions
 
-<p align="center"><img src="https://raw.githubusercontent.com/loul0une/loul0une/main/assets/calendar.svg" alt="Contributions" width="100%"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/loul0une/loul0une/main/isocalendar.svg" alt="Contributions" width="100%"/></p>
 
 <details>
-<summary><b>▶ Déclencher le snake  ·  recliquer pour revenir au calendrier</b></summary>
+<summary><b>▶ Déclencher le snake  ·  recliquer pour refermer</b></summary>
 <br>
 <p align="center"><img src="https://raw.githubusercontent.com/loul0une/loul0une/main/assets/snake.svg" alt="Snake" width="100%"/></p>
 </details>

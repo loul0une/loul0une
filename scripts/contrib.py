@@ -1,4 +1,4 @@
-"""Builds assets/calendar.svg (all years) and assets/snake.svg (last 12 months) from GitHub contributions."""
+"""Builds assets/snake.svg (last 12 months) from GitHub contributions."""
 import datetime as dt, json, os, sys, urllib.request
 
 USER = os.environ.get("GH_USER", "loul0une")
@@ -16,14 +16,11 @@ def gql(query, **variables):
         sys.exit(str(body["errors"]))
     return body["data"]["user"]
 
-Q = """query($u:String!,$f:DateTime,$t:DateTime){user(login:$u){contributionsCollection(from:$f,to:$t){
-contributionYears contributionCalendar{totalContributions weeks{contributionDays{weekday contributionLevel}}}}}}"""
+Q = """query($u:String!){user(login:$u){contributionsCollection{
+contributionCalendar{totalContributions weeks{contributionDays{weekday contributionLevel}}}}}}"""
 
-def fetch(year=None):
-    v = {"u": USER}
-    if year:
-        v.update(f=f"{year}-01-01T00:00:00Z", t=f"{year}-12-31T23:59:59Z")
-    return gql(Q, **v)["contributionsCollection"]
+def fetch():
+    return gql(Q, u=USER)["contributionsCollection"]
 
 def cells(cal, dy):
     for x, week in enumerate(cal["weeks"]):
@@ -38,15 +35,6 @@ def svg(w, h, body, style=""):
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">'
             f'<style>text{{font:600 12px -apple-system,Segoe UI,sans-serif;fill:#c9d1d9}}{style}</style>'
             f'<rect width="{w}" height="{h}" rx="10" fill="#0d1117"/>{body}</svg>')
-
-def calendar(years):
-    """years: list of (year, contributionCalendar), newest first."""
-    body, y = "", 0
-    for year, cal in years:
-        body += f'<text x="20" y="{y + 24}">{year} · {cal["totalContributions"]} contributions</text>'
-        body += "".join(rect(px, py, l) for _, _, px, py, l in cells(cal, y + 34))
-        y += 34 + 7 * STEP
-    return svg(40 + 53 * STEP, y + 14, body)
 
 def snake(cal):
     # Zigzag through every column so that no cell, even empty, is skipped.
@@ -82,16 +70,11 @@ def demo():
     return {"totalContributions": 0, "weeks": weeks}
 
 def main():
-    if "--demo" in sys.argv:  # fake data, only to preview the rendering
-        last, years = demo(), [("DEMO DATA", demo())]
-    else:
-        current = fetch()
-        last = current["contributionCalendar"]
-        years = [(y, fetch(y)["contributionCalendar"]) for y in current["contributionYears"]]
+    # --demo: fake data, only to preview the rendering
+    cal = demo() if "--demo" in sys.argv else fetch()["contributionCalendar"]
     os.makedirs(OUT, exist_ok=True)
-    for name, content in (("calendar", calendar(years)), ("snake", snake(last))):
-        with open(f"{OUT}/{name}.svg", "w") as f:
-            f.write(content)
+    with open(f"{OUT}/snake.svg", "w") as f:
+        f.write(snake(cal))
 
 if __name__ == "__main__":
     main()
